@@ -18,3 +18,5 @@ cccc
 valgrind
 proftools eclipse
 
+## Hints for usage
+Menu für die Virtualbox im Vollmodus aufrufen: rechte Strg + pos1
