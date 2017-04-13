@@ -1,6 +1,8 @@
 Welcome to the SwAuMaBo wiki!
 Mit diesem Wiki wird alles rundrum um die Vorlesung organisiert.
-Es hat folgenden Unterprojekte
+
+Es hat folgenden Unterprojektes:
+
 [[aascript]] : Vorlesungsscripte für die Vorlesung Softwareentwicklung in der Automobilindustrie
 
 [aescript] : Vorlesungsscripte für die Vorlesung Echtzeit
